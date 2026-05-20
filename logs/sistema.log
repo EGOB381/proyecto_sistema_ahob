@@ -1,0 +1,54 @@
+[2026-05-19 21:33:23] [INFO] Sistema Software AHOB iniciado.
+[2026-05-19 21:33:23] [EVENTO] Cliente registrado: Cliente [6F4CD468] Diana Cely (TecnoCely) | diana.cely@gmail.com | Tel: 3001234567 | Reservas: 0
+[2026-05-19 21:33:23] [EVENTO] Cliente registrado: Cliente [48EA6816] Carlos Ruiz | cruiz@empresa.co | Tel: 6011234567 | Reservas: 0
+[2026-05-19 21:33:23] [EVENTO] Cliente registrado: Cliente [F47B286B] Elkin Orozco (AHOB Asociados) | diana@softwareahob.com | Tel: 3109876543 | Reservas: 0
+[2026-05-19 21:33:23] [ERROR] No se pudo registrar cliente '': El nombre no puede estar vaciio.
+[2026-05-19 21:33:23] [ERROR] No se pudo registrar cliente 'Lu': El nombre debe tener al menos 3 caracteres.
+[2026-05-19 21:33:23] [ERROR] No se pudo registrar cliente 'Pedro Gómez': Email inválido: 'correo_invalido'.
+[2026-05-19 21:33:23] [EVENTO] Servicio agregado: [SALA] Sala Bogotá | $80000.00/hr | Disponible | Cap: 20 personas | Equipada
+[2026-05-19 21:33:23] [EVENTO] Servicio agregado: [SALA] Sala Medellín | $60000.00/hr | Disponible | Cap: 10 personas | Básica
+[2026-05-19 21:33:23] [EVENTO] Servicio agregado: [EQUIPO] Pack Laptops | $45000.00/hr | Disponible | Equipo: laptop | Uds: 5
+[2026-05-19 21:33:23] [EVENTO] Servicio agregado: [EQUIPO] Proyector HD | $30000.00/hr | Disponible | Equipo: proyector | Uds: 2
+[2026-05-19 21:33:23] [EVENTO] Servicio agregado: [ASESORIA] Consultoría Cloud | $120000.00/hr | Disponible | Esp: cloud | Nivel: Lead
+[2026-05-19 21:33:23] [EVENTO] Servicio agregado: [ASESORIA] Auditoría Seguridad | $100000.00/hr | Disponible | Esp: ciberseguridad | Nivel: Senior
+[2026-05-19 21:33:23] [ERROR] Servicio inválido: El precio por hora debe ser mayor a 0.
+[2026-05-19 21:33:23] [ERROR] Servicio inválido: Equipo 'dron' no disponible. Opciones: laptop, tablet, servidor, impresora, camara, proyector.
+[2026-05-19 21:33:23] [ERROR] Servicio inválido: Especialidad 'marketing' no válida. Opciones: software, ciberseguridad, cloud, datos, gestion, legal.
+[2026-05-19 21:33:23] [EVENTO] Reserva F6E74C26 creada | Cliente: Diana Cely | Servicio: Sala Bogotá | 3h
+[2026-05-19 21:33:23] [EVENTO] Reserva 5599070D creada | Cliente: Carlos Ruiz | Servicio: Pack Laptops | 8h
+[2026-05-19 21:33:23] [EVENTO] Reserva 423271E9 creada | Cliente: Elkin Orozco | Servicio: Consultoría Cloud | 4h
+[2026-05-19 21:33:23] [EVENTO] Reserva C2A0BB94 creada | Cliente: Diana Cely | Servicio: Auditoría Seguridad | 2h
+[2026-05-19 21:33:23] [EVENTO] Reserva DEC4F8C7 creada | Cliente: Carlos Ruiz | Servicio: Sala Medellín | 1h
+[2026-05-19 21:33:23] [ERROR] Reserva no creada: La duración debe ser mayor a 0.
+[2026-05-19 21:33:23] [ERROR] Reserva no creada: La duración debe ser mayor a 0.
+[2026-05-19 21:33:23] [ERROR] Reserva no creada: El servicio 'Sala Cerrada' no está disponible.
+[2026-05-19 21:33:23] [EVENTO] Reserva F6E74C26 CONFIRMADA | Cliente: Diana Cely
+[2026-05-19 21:33:23] [EVENTO] Reserva F6E74C26 PROCESADA | Costo: $308448.00 | Cliente: Diana Cely
+[2026-05-19 21:33:23] [INFO] Intento de procesamiento de reserva F6E74C26 finalizado.
+[2026-05-19 21:33:23] [EVENTO] Reserva 5599070D CONFIRMADA | Cliente: Carlos Ruiz
+[2026-05-19 21:33:23] [EVENTO] Reserva 5599070D PROCESADA | Costo: $2142000.00 | Cliente: Carlos Ruiz
+[2026-05-19 21:33:23] [INFO] Intento de procesamiento de reserva 5599070D finalizado.
+[2026-05-19 21:33:23] [EVENTO] Reserva 423271E9 CONFIRMADA | Cliente: Elkin Orozco
+[2026-05-19 21:33:23] [EVENTO] Reserva 423271E9 PROCESADA | Costo: $1562803.20 | Cliente: Elkin Orozco
+[2026-05-19 21:33:23] [INFO] Intento de procesamiento de reserva 423271E9 finalizado.
+[2026-05-19 21:33:23] [EVENTO] Reserva C2A0BB94 CONFIRMADA | Cliente: Diana Cely
+[2026-05-19 21:33:23] [EVENTO] Reserva C2A0BB94 PROCESADA | Costo: $618800.00 | Cliente: Diana Cely
+[2026-05-19 21:33:23] [INFO] Intento de procesamiento de reserva C2A0BB94 finalizado.
+[2026-05-19 21:33:23] [EVENTO] Reserva DEC4F8C7 CONFIRMADA | Cliente: Carlos Ruiz
+[2026-05-19 21:33:23] [EVENTO] Reserva DEC4F8C7 PROCESADA | Costo: $71400.00 | Cliente: Carlos Ruiz
+[2026-05-19 21:33:23] [INFO] Intento de procesamiento de reserva DEC4F8C7 finalizado.
+[2026-05-19 21:33:23] [EVENTO] Reserva 7E406189 creada | Cliente: Elkin Orozco | Servicio: Proyector HD | 3h
+[2026-05-19 21:33:23] [ERROR] Procesamiento fallido [7E406189]: Solo se pueden procesar reservas CONFIRMADAS. Estado actual: 'PENDIENTE'.
+[2026-05-19 21:33:23] [INFO] Intento de procesamiento de reserva 7E406189 finalizado.
+[2026-05-19 21:33:23] [EVENTO] Reserva 239706FE creada | Cliente: Carlos Ruiz | Servicio: Sala Medellín | 2h
+[2026-05-19 21:33:23] [EVENTO] Reserva 239706FE CONFIRMADA | Cliente: Carlos Ruiz
+[2026-05-19 21:33:23] [EVENTO] Reserva 239706FE CANCELADA | Motivo: El cliente cambió de fecha
+[2026-05-19 21:33:23] [ERROR] Procesamiento fallido [239706FE]: Solo se pueden procesar reservas CONFIRMADAS. Estado actual: 'CANCELADA'.
+[2026-05-19 21:33:23] [INFO] Intento de procesamiento de reserva 239706FE finalizado.
+[2026-05-19 21:33:23] [ERROR] Cálculo inválido: Descuento inválido: 1.5. Debe estar entre 0 y 1.
+[2026-05-19 21:33:23] [EVENTO] Cliente creado correctamente: Aura Joya
+[2026-05-19 21:33:23] [EVENTO] Reserva 634097D0 creada | Cliente: Diana Cely | Servicio: Sala Bogotá | 1h
+[2026-05-19 21:33:23] [EVENTO] Reserva 634097D0 CONFIRMADA | Cliente: Diana Cely
+[2026-05-19 21:33:23] [EVENTO] Reserva 634097D0 PROCESADA | Costo: $114240.00 | Cliente: Diana Cely
+[2026-05-19 21:33:23] [INFO] Intento de procesamiento de reserva 634097D0 finalizado.
+[2026-05-19 21:33:23] [INFO] Bloque finally ejecutado tras reserva de prueba.
